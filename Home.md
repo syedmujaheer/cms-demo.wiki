@@ -18,7 +18,7 @@
    5.1 [Security Enhancements](#51-security-enhancements)  
    5.2 [High Availability](#52-high-availability)  
    5.3 [Cost Optimization](#53-cost-optimization)  
-6. Docker container info
+6. [Docker container info](#6-Docker container info)
 ---
 
 ## 1. Introduction
