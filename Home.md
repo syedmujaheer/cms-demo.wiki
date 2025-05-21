@@ -38,8 +38,7 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 * NAT Gateway + Internet Gateway
 * Bastion Host (SSH jumpbox)
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -51,16 +50,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/syed.m/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/syed.m/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
@@ -1461,11 +1451,7 @@ NAT Gateway | EIP in Public Subnet
 
 
 
-<div class=MsoNormal align=center style='text-align:center'>
-
-<hr size=1 width="100%" noshade style='color:#404040' align=center>
-
-</div>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <h1><a name="_Toc198726246">4. Achievements</a><o:p></o:p></h1>
 
@@ -1477,6 +1463,11 @@ mso-bidi-font-family:"Segoe UI Emoji"'>✅</span>&nbsp;<b>Implemented</b>:<o:p><
      VPC, IGW, NAT, EC2, Security Groups.<o:p></o:p></li>
  <li class=MsoNormal style='mso-list:l2 level1 lfo1;tab-stops:list 36.0pt'>ECS
      auto-scaling (2 min, 4 max tasks).<o:p></o:p></li>
+ <li class=MsoNormal style='mso-list:l2 level1 lfo1;tab-stops:list 36.0pt'>This
+     infrastructure is designed to scale horizontally at application level,
+     however, when the application data demands grow, consider scaling RDS
+     infrastructure to suite the demand. One option is to consider using
+     Serverless MYSQL.<o:p></o:p></li>
  <li class=MsoNormal style='mso-list:l2 level1 lfo1;tab-stops:list 36.0pt'>ALB
      restricting CMS traffic.<o:p></o:p></li>
 </ul>
@@ -1487,14 +1478,11 @@ mso-bidi-font-family:"Segoe UI Emoji"'>✅</span>&nbsp;<b>Security</b>:<o:p></o:
 <ul style='margin-top:0cm' type=disc>
  <li class=MsoNormal style='mso-list:l6 level1 lfo2;tab-stops:list 36.0pt'>No
      public RDS/ECS exposure.<o:p></o:p></li>
+ <li class=MsoNormal style='mso-list:l6 level1 lfo2;tab-stops:list 36.0pt'>Create
+     a dedicated DB user for CMS Database<o:p></o:p></li>
 </ul>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='text-align:center;mso-list:l6 level1 lfo2;
-     tab-stops:list 36.0pt'>
-     <hr size=1 width="100%" noshade style='color:#404040' align=center>
- </li>
-</ul>
+<p class=MsoNormal style='margin-left:36.0pt'><o:p>&nbsp;</o:p></p>
 
 <h1><a name="_Toc198726247">5. Recommendations</a><o:p></o:p></h1>
 
@@ -1502,14 +1490,19 @@ mso-bidi-font-family:"Segoe UI Emoji"'>✅</span>&nbsp;<b>Security</b>:<o:p></o:
 
 <p class=MsoNormal><span style='font-family:"Segoe UI Emoji",sans-serif;
 mso-bidi-font-family:"Segoe UI Emoji"'>&#128313;</span>&nbsp;<b>HTTPS (ALB +
-ACM)</b><o:p></o:p></p>
+ACM)<o:p></o:p></b></p>
 
 <ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal style='mso-list:l1 level1 lfo3;tab-stops:list 36.0pt'>Due
+     to lack of hosted domain, this solution is using http but in production it
+     must be using traffic over https.<o:p></o:p></li>
  <li class=MsoNormal style='mso-list:l1 level1 lfo3;tab-stops:list 36.0pt'><i>Action</i>:
      Add HTTPS listener (443) with AWS Certificate Manager.<o:p></o:p></li>
  <li class=MsoNormal style='mso-list:l1 level1 lfo3;tab-stops:list 36.0pt'><i>Benefit</i>:
      Encrypts CMS traffic.<o:p></o:p></li>
 </ul>
+
+<p class=MsoNormal style='margin-left:36.0pt'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span style='font-family:"Segoe UI Emoji",sans-serif;
 mso-bidi-font-family:"Segoe UI Emoji"'>&#128313;</span>&nbsp;<b>AWS WAF</b><o:p></o:p></p>
@@ -1558,6 +1551,3 @@ to S3</b><o:p></o:p></p>
 </body>
 
 </html>
-
-
-
