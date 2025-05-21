@@ -74,8 +74,9 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 ## 4. Achievements
 ✅ **Implemented**:
 - Terraform-managed VPC, IGW, NAT, EC2, Security Groups
-- ECS auto-scaling (2 min, 4 max tasks)
-- ALB restricting CMS to HTTP-only traffic
+- ECS auto-scaling (2 min, 4 max tasks). 
+- This infrastructure is designed to scale horizontally at application level, however, when the application data demands grows, consider scaling RDS infrastructure to suite the demand. One option is to consider using Serverless MYSQL.
+- ALB restricting CMS traffic
 
 ✅ **Security**:
 - No public RDS/ECS exposure
@@ -86,6 +87,9 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 ## 5. Recommendations
 
 ### 5.1 Security Enhancements
+
+Due to lack of hosted domain, this solution is using http but in production it must be using traffic over https.
+
 🔹 **HTTPS (ALB + ACM)**  
 - *Action*: Add HTTPS listener (443) with ACM  
 - *Benefit*: Encrypts CMS traffic  
