@@ -5,17 +5,17 @@ Date: [21/05/25]
 Version: 1.0
 ________________________________________
 Contents
-1. Introduction	1
-2. Architecture Diagram	1
-3. Infrastructure Components	1
-3.1 Networking	1
-3.2 Security	2
-3.3 Compute & Storage	2
-4. Achievements	3
-5. Recommendations	3
-5.1 Security Enhancements	3
-5.2 High Availability	3
-5.3 Cost Optimization	3
+# 1. Introduction	
+# 2. Architecture Diagram	
+# 3. Infrastructure Components	
+## 3.1 Networking	
+## 3.2 Security	
+## 3.3 Compute & Storage	
+# 4. Achievements	
+# 5. Recommendations	
+## 5.1 Security Enhancements	
+## 5.2 High Availability	
+## 5.3 Cost Optimization	
 
 ________________________________________
 1. Introduction
