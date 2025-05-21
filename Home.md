@@ -18,12 +18,12 @@
    5.1 [Security Enhancements](#51-security-enhancements)  
    5.2 [High Availability](#52-high-availability)  
    5.3 [Cost Optimization](#53-cost-optimization)  
-
+6. Docker container info
 ---
 
 ## 1. Introduction
-This document demonstrates serverless approach of hosting a CMS in AWS Cloud using:
-- ECS Fargate (Docker containers)
+This document demonstrates serverless approach of hosting a CMS application in AWS Cloud using:
+- ECS Fargate (Docker containers 'Directus')
 - RDS MySQL (Multi-AZ)
 - ALB (Public-facing)
 - Terraform (Infrastructure as Code)
@@ -53,7 +53,7 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 |--------------------|----------------------------------------|
 | VPC               | CIDR: `10.0.0.0/16`, DNS enabled       |
 | Public Subnets    | 1 per AZ (`10.0.1.0/24`, `10.0.2.0/24`, etc.) |
-| Private Subnets   | 1 per AZ (`10.0.10.0/24`, `10.0.11.0/24`) |
+| Private Subnets   | 1 per AZ (`10.0.10.0/24`, `10.0.11.0/24`, etc.) |
 | Internet Gateway  | Attached to VPC                        |
 | NAT Gateway       | EIP in Public Subnet                   |
 
@@ -80,7 +80,6 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 
 ✅ **Security**:
 - No public RDS/ECS exposure
-- Create a dedicated DB user for CMS Database
 
 ---
 
@@ -99,7 +98,9 @@ Due to lack of hosted domain, this solution is using http but in production it m
 - *Benefit*: Protects against exploits  
 
 🔹 **GuardDuty**  
-- *Action*: Enable threat detection  
+- *Action*: Enable threat detection 
+ 🔹 **Database Security**  
+- *Action*: Dedicated DB user for CMS Database
 
 ### 5.2 High Availability
 🔹 **Multi-AZ NAT Gateway**  
@@ -111,3 +112,8 @@ Due to lack of hosted domain, this solution is using http but in production it m
 - *Action*: Enable logging for traffic analysis  
 
 ---
+
+## 6. Docker container info
+
+- Information about the Directus Docker container can be found at the following link:
+https://hub.docker.com/r/directus/directus
