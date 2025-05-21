@@ -59,7 +59,7 @@ This document demonstrates serverless approach of hosting a CMS application in A
 | NAT Gateway       | EIP in Public Subnet                   |
 
 ### 3.2 Security
-- **Public (Bastion)**: SSH (port 22) from anywhere
+- **Public (Bastion)**: SSH (port 22) from a known public IP.
 - **Private (ECS)**: HTTP (80) from ALB only
 - **ALB**: HTTP traffic from internet
 - **Directus**: Custom ports (e.g., 8055 for CMS API)
@@ -100,8 +100,9 @@ Due to lack of hosted domain, this solution is using http but in production it m
 
 🔹 **GuardDuty**  
 - *Action*: Enable threat detection 
- 🔹 **Database Security**  
-- *Action*: Dedicated DB user for CMS Database
+
+🔹 **Database Security**  
+- *Action*: Create a dedicated DB user for CMS Database
 
 ### 5.2 High Availability
 🔹 **Multi-AZ NAT Gateway**  
