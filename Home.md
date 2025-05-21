@@ -18,18 +18,18 @@ ________________________________________
 ## 5.3 Cost Optimization	
 
 ________________________________________
-1. Introduction
+## 1. Introduction
 This document describes the AWS-hosted Content Management System (CMS) built using:
 •	ECS Fargate (Docker containers)
 •	RDS MySQL (Multi-AZ)
 •	ALB (Public-facing)
 •	Terraform (Infrastructure as Code)
-Key Features:
+### Key Features:
 ✔ Scalable: Auto-scaling ECS tasks (2–4 containers)
 ✔ Secure: Isolated subnets, Bastion host, least-privilege access
 ✔ Highly Available: Multi-AZ RDS and VPC design
 
-2. Architecture Diagram
+## 2. Architecture Diagram
 ![image](https://github.com/user-attachments/assets/936bf673-8e3b-41a5-b453-836a582067e6)
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
