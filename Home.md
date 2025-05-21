@@ -1,10 +1,10 @@
-CMS Solution Design Document
+# CMS Solution Design Document
 
 Prepared by [Syed]
 Date: [21/05/25]
 Version: 1.0
 ________________________________________
-Contents
+# Contents
 # 1. Introduction	
 # 2. Architecture Diagram	
 # 3. Infrastructure Components	
