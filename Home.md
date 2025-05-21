@@ -38,6 +38,8 @@ This document demonstrates serverless approach of hosting a CMS in AWS Cloud usi
 * NAT Gateway + Internet Gateway
 * Bastion Host (SSH jumpbox)
 
+## 3. Infrastructure Components
+### 3.1 Networking
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -1436,10 +1438,6 @@ ul
 <body lang=EN-NZ style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-<h1><a name="_Toc198726242">3. Infrastructure Components</a><o:p></o:p></h1>
-
-<h2><a name="_Toc198726243">3.1 Networking</a><o:p></o:p></h2>
-
 
 Component | Configuration
 -- | --
@@ -1482,8 +1480,6 @@ mso-bidi-font-family:"Segoe UI Emoji"'>✅</span>&nbsp;<b>Security</b>:<o:p></o:
      a dedicated DB user for CMS Database<o:p></o:p></li>
 </ul>
 
-<p class=MsoNormal style='margin-left:36.0pt'><o:p>&nbsp;</o:p></p>
-
 <h1><a name="_Toc198726247">5. Recommendations</a><o:p></o:p></h1>
 
 <h2><a name="_Toc198726248">5.1 Security Enhancements</a><o:p></o:p></h2>
@@ -1501,8 +1497,6 @@ ACM)<o:p></o:p></b></p>
  <li class=MsoNormal style='mso-list:l1 level1 lfo3;tab-stops:list 36.0pt'><i>Benefit</i>:
      Encrypts CMS traffic.<o:p></o:p></li>
 </ul>
-
-<p class=MsoNormal style='margin-left:36.0pt'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span style='font-family:"Segoe UI Emoji",sans-serif;
 mso-bidi-font-family:"Segoe UI Emoji"'>&#128313;</span>&nbsp;<b>AWS WAF</b><o:p></o:p></p>
@@ -1551,3 +1545,4 @@ to S3</b><o:p></o:p></p>
 </body>
 
 </html>
+
